@@ -1,4 +1,5 @@
 Bem vindo(a) ao prison_game_101 wiki!
+![](https://raw.githubusercontent.com/Dheyson/prison_game_101/master/Assets/tela.png)
 
 prison_game_101_project
 Projeto feito na Unity com o MonoDevelop para o curso Learn to Code by Making Games - Complete C# Unity Developer" por Ben Tristem. na Udemy Academy.
